@@ -16,6 +16,12 @@
       "name": "hello-world",
       "title": "Hello World",
       "description": "Says hello world back!",
+      "mode": "view"
+    },
+    {
+      "name": "toast",
+      "title": "Toast!",
+      "description": "Toasty Toasty!",
       "mode": "no-view"
     }
   ],
